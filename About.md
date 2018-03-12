@@ -4,9 +4,9 @@ This repository contains the files used for generating the website. The theme is
 
 Features of the site:
 
-Custom Dark Mode
-Responsive Theme
-Easy Navigation
-Uses Bootstrap
-Uses Font Awesome
-Uses Animate.css
+* Custom Dark Mode
+* Responsive Theme
+* Easy Navigation
+* Uses Bootstrap
+* Uses Font Awesome
+* Uses Animate.css
