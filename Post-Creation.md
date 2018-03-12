@@ -8,10 +8,15 @@ A useful resource on Markdown can be found [here](https://daringfireball.net/pro
 Announcement Post Format
 
 `---`
+
 `layout: post`
+
 `title: `
+
 `author: `
+
 `categories: [ ]`
+
 `---`
 
 `Short Description`
