@@ -5,7 +5,7 @@
 
 A useful resource on Markdown can be found [here](https://daringfireball.net/projects/markdown/).
 
-Announcement Post Format
+### Announcement Format
 
 `---`
 
