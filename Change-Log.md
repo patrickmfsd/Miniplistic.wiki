@@ -17,7 +17,7 @@
 - Text Fixes
 - Dixed issue that prevented clicking the site logo to go back to home
 
-### What's new in v1.2.1 (12 March 2018)
+## What's new in v1.2.1 (12 March 2018)
 - Luanched on Github
 - iPhone X Ready
 - Added CSS Padding
