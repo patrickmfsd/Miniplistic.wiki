@@ -2,6 +2,7 @@
 - Layout Fixes
 - Frontmater Fixes 
 - Added about page link option in _config.yml
+- Added Banner Text setting in _config.yml
 - Updated About page
 
 ## What's new in v2.0 (9 April 2018)
