@@ -1,3 +1,9 @@
+## What's new in v2.0.1 (23 April 2018)
+- Layout Fixes
+- Frontmater Fixes 
+- Added about page link option in _config.yml
+- Updated About page
+
 ## What's new in v2.0 (9 April 2018)
 - Updated and Migrated to Bootstrap 4
 	- Updated JS and jQuery scripts
