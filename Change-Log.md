@@ -1,5 +1,9 @@
 ## What's new in v2.1 (TBA)
-Coming Soon.......
+- Custom Code Highlighting 
+- Post padding fix
+- Added more font families
+- Added support for prefers-color-scheme css media query 
+- Misc. Bug Fixes
 
 ## What's new in v2.0.1 (23 April 2018)
 - Layout Fixes
