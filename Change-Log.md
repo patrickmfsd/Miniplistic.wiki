@@ -1,4 +1,4 @@
-## What's new in v2.1 (TBA)
+## What's new in v2.1 (1 Dec 2018)
 - Custom Code Highlighting 
 - Post padding fix
 - Added more font families
